@@ -1,13 +1,13 @@
-const aplicarIva = precio => precio * 1.19;
+const productos = [
+{ id: 1, nombre: 'Mouse', precio: 50000, categoria: 'Perifericos', stock: 5 },
+{ id: 2, nombre: 'Teclado', precio: 90000, categoria: 'Perifericos', stock: 0 },
+{ id: 3, nombre: 'Monitor', precio: 650000, categoria: 'Pantallas', stock: 3 },
+{ id: 4, nombre: 'Portatil', precio: 2450000, categoria: 'Pantallas', stock: 8},
+{ id: 5, nombre: 'Audifonos Inalambricos', precio: 60000, categoria: 'Electronica', stock: 10},
+{ id: 6, nombre: 'Teclado mecanico', precio: 160000, categoria: 'Accesorios de computadora', stock: 5},
+{ id: 7, nombre: 'Mouse GAmer', precio: 75000, categoria: 'Accesorios de Computadora', stock: 7},
+{ id: 8, nombre: 'Cargador Portatil', precio: 95000, categoria: 'Accesorios para celular', stock: 0},
+{ id: 9, nombre: 'Parlante Bluetooth', precio: 120000, categoria: 'Audio', stock: 4 },
+{ id: 10, nombre: 'Disco externo', precio: 230000, categoria: 'Almacenamiento', stock: 6 },
 
-const cuadrado = numero => numero * numero;
-
-const esMayorEdad = edad => edad >= 18
-  ? `Tienes ${edad} años; eres mayor de edad.`
-  : `Tienes ${edad} años; eres menor de edad.`;
-
-const nombreCompleto = (nombre, apellido) => `${nombre} ${apellido}`;
-
-console.log("Cuadrado de 5:", cuadrado(5));
-console.log(esMayorEdad(20));
-console.log("Nombre completo:", nombreCompleto("Natalia", "Torres"));
+];
