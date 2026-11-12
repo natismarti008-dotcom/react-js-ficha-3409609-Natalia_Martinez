@@ -1,34 +1,13 @@
-// console.log() muestra un valor en la consola; return entrega un valor desde una función para poder usarlo después.
-function calcularTotal(precio, cantidad) {
-  const total = precio * cantidad;
-  return total;
-}
+const aplicarIva = precio => precio * 1.19;
 
-function sumar(a, b) {
-  return a + b;
-}
+const cuadrado = numero => numero * numero;
 
-function restar(a, b) {
-  return a - b;
-}
+const esMayorEdad = edad => edad >= 18
+  ? `Tienes ${edad} años; eres mayor de edad.`
+  : `Tienes ${edad} años; eres menor de edad.`;
 
-function multiplicar(a, b) {
-  return a * b;
-}
+const nombreCompleto = (nombre, apellido) => `${nombre} ${apellido}`;
 
-function dividir(a, b) {
-  return a / b;
-}
-
-function calcularPromedio(nota1, nota2, nota3) {
-  return (nota1 + nota2 + nota3) / 3;
-}
-
-console.log("Suma:", sumar(10, 5));
-console.log("Resta:", restar(10, 5));
-console.log("Multiplicacion:", multiplicar(10, 5));
-console.log("Division:", dividir(10, 5));
-console.log("Promedio:", calcularPromedio(4, 5, 3));
-
-const resultado = calcularTotal(50000, 3);
-console.log("Total:", resultado);
+console.log("Cuadrado de 5:", cuadrado(5));
+console.log(esMayorEdad(20));
+console.log("Nombre completo:", nombreCompleto("Natalia", "Torres"));
