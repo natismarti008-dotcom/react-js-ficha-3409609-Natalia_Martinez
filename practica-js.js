@@ -11,3 +11,7 @@ const productos = [
 { id: 10, nombre: 'Disco externo', precio: 230000, categoria: 'Almacenamiento', stock: 6 },
 
 ];
+
+productos.forEach((producto, indice) => {
+console.log(`${indice + 1}. ${producto.nombre}- ${producto.precio}- ${producto.stock}`);
+});
