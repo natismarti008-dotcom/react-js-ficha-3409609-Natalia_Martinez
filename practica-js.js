@@ -49,6 +49,21 @@ function buscarProducto(id) {
   return productos.find(producto => producto.id === id);
 }
 
+// 11 Reto 7:  some(), every() y reduce()
+
+const hayAgotados = productos.some(producto => producto.stock === 0);
+
+const preciosValidos = productos.every(producto => producto.precio > 0);
+
+const valorInventario = productos.reduce(
+  (total, producto) => total + producto.precio * producto.stock,
+  0
+);
+
+const hayPrecioMayorAUnMillon = productos.some(producto => producto.precio > 1000000);
+
+const stockValido = productos.every(producto => producto.stock >= 0);
+
 console.log("\n_________________RETO 6_____________________");
 
 console.log("\n===== PRODUCTOS DISPONIBLES ======");
@@ -72,3 +87,22 @@ console.log(producto5);
 console.log("\n===== BUSCAR PRODUCTO CON LA FUNCION buscarProducto ======");
 console.log(buscarProducto(5));
 
+
+// RETO 7
+
+console.log("\n_________________RETO 7_____________________");
+
+console.log("\n===== ¿HAY PRODUCTOS AGOTADOS? ======");
+console.log(hayAgotados);
+
+console.log("\n===== ¿TODOS LOS PRECIOS SON VALIDOS? ======");
+console.log(preciosValidos);
+
+console.log("\n===== VALOR TOTAL DEL INVENTARIO ======");
+console.log(valorInventario);
+
+console.log("\n===== ¿HAY PRODUCTOS QUE CUESTAN MAS DE $1.000.000? ======");
+console.log(hayPrecioMayorAUnMillon);
+
+console.log("\n===== ¿TODO EL STOCK ES VALIDO? ======");
+console.log(stockValido);
