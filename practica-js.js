@@ -79,6 +79,7 @@ console.log(nombre, precio, stock);
 
 const productoActualizado = {
 ...productos[0],
+precio: 65000,
 stock: 8
 };
 
@@ -87,6 +88,10 @@ stock: 8
 
 const estado = productoActualizado.stock > 0 ? 'Disponible' : 'Agotado';
 console.log(estado);
+
+// Tarea: copiar el producto cambiando el precio y el stock
+console.log(`El producto ${productoActualizado.nombre} ahora cuesta $${productoActualizado.precio}, tiene ${productoActualizado.stock} unidades y esta ${estado}.`);
+console.log("Producto original sin cambios:", productos[0]);
 
 
 
