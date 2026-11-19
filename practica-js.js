@@ -64,6 +64,34 @@ const hayPrecioMayorAUnMillon = productos.some(producto => producto.precio > 100
 
 const stockValido = productos.every(producto => producto.stock >= 0);
 
+
+
+//12. Reto 8: JavaScript moderno
+
+//12.1 Template literals
+console.log(`El producto ${productos[0].nombre} cuesta $${productos[0].precio}`);
+
+//12.2 Desestructuración
+const { nombre, precio, stock } = productos[0];
+console.log(nombre, precio, stock);
+
+//12.3 Spread
+
+const productoActualizado = {
+...productos[0],
+stock: 8
+};
+
+
+//12.4 Operador ternario
+
+const estado = productoActualizado.stock > 0 ? 'Disponible' : 'Agotado';
+console.log(estado);
+
+
+
+
+
 console.log("\n_________________RETO 6_____________________");
 
 console.log("\n===== PRODUCTOS DISPONIBLES ======");
