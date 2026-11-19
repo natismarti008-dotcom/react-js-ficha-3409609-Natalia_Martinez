@@ -33,9 +33,42 @@ const disponibles = productos.filter(producto => producto.stock > 0);
 
 const producto3 = productos.find(producto => producto.id === 3);
 
+const precioMAyor100000 = productos.filter(producto => producto.precio > 100000);
 
+const preciosEntre50000y200000 = productos.filter(
+  producto => producto.precio >= 50000 && producto.precio <= 200000
+);
 
+const productosPerifericos = productos.filter(
+  producto => producto.categoria === 'Perifericos'
+);
 
-console.log("_________________RETO 6_____________________")
+const producto5 = productos.find(producto => producto.id === 5);
+
+function buscarProducto(id) {
+  return productos.find(producto => producto.id === id);
+}
+
+console.log("\n_________________RETO 6_____________________");
+
+console.log("\n===== PRODUCTOS DISPONIBLES ======");
 console.log(disponibles);
+
+console.log("\n===== BUSCAR PRODUCTO CON ID = 3 ======");
 console.log(producto3);
+
+console.log("\n===== FILTRAR PRODUCTOS CON MAS DE $100.000 ======");
+console.log(precioMAyor100000);
+
+console.log("\n===== FILTRAR PRODUCTOS ENTRE $50.000 Y $200.000 ======");
+console.log(preciosEntre50000y200000);
+
+console.log("\n===== PRODUCTOS DE LA CATEGORIA PERIFERICOS ======");
+console.log(productosPerifericos);
+
+console.log("\n===== BUSCAR PRODUCTO CON ID = 5 ======");
+console.log(producto5);
+
+console.log("\n===== BUSCAR PRODUCTO CON LA FUNCION buscarProducto ======");
+console.log(buscarProducto(5));
+
