@@ -13,6 +13,8 @@ const productos = [
 ];
 
 
+// Reto 5: map()
+
 const nombres = productos.map(producto => producto.nombre);
 console.log(nombres);
 
@@ -25,3 +27,15 @@ const resumenProductos = productos.map(
 );
 console.log(resumenProductos);
 
+// 10. Reto 6: filter() y find()
+
+const disponibles = productos.filter(producto => producto.stock > 0);
+
+const producto3 = productos.find(producto => producto.id === 3);
+
+
+
+
+console.log("_________________RETO 6_____________________")
+console.log(disponibles);
+console.log(producto3);
