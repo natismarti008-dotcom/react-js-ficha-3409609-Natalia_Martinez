@@ -28,6 +28,13 @@
   margin-top: 28px;
 }
 
+.titulo-seccion {
+  margin: 36px 0 0;
+  color: var(--text-h);
+  font-size: 1.5rem;
+  text-align: left;
+}
+
 .producto-card {
   box-sizing: border-box;
   padding: 20px;
