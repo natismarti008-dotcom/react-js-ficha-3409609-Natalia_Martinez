@@ -1,16 +1,57 @@
-# React + Vite
+# Tienda tecnológica
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Catálogo de productos creado con React y Vite como práctica de JavaScript aplicado a React. La página muestra tarjetas con la información de cada producto, indica si está disponible o agotado y calcula el número de productos disponibles y el valor total del inventario.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Muestra el nombre, la categoría, el precio y el stock de cada producto.
+- Indica si cada producto está disponible o agotado.
+- Cuenta los productos con stock mayor que cero.
+- Calcula el valor del inventario multiplicando el precio de cada producto por su stock.
+- Organiza las tarjetas en un diseño adaptable a distintos tamaños de pantalla.
 
-## React Compiler
+## Tecnologías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Vite
+- CSS
 
-## Expanding the Oxlint configuration
+## Requisitos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Necesitas tener Node.js y npm instalados.
+
+## Instalación y ejecución
+
+Desde la carpeta del proyecto, instala las dependencias y enciende el servidor de desarrollo:
+
+```bash
+npm install
+npm run dev
+```
+
+Abre en el navegador la dirección local que muestre Vite en la terminal (normalmente `http://localhost:5173`).
+
+## Comandos disponibles
+
+```bash
+npm run dev      # Inicia el servidor de desarrollo
+npm run build    # Genera la versión de producción
+npm run lint     # Revisa el código
+npm run preview  # Previsualiza la versión de producción
+```
+
+## Estructura principal
+
+```text
+src/
+├── components/
+│   └── ProductoCard.jsx
+├── data/
+│   └── productos.js
+├── App.jsx
+├── App.css
+└── index.css
+```
+
+Los productos se definen en `src/data/productos.js`. Para agregar o editar un producto, modifica ese arreglo; cada elemento contiene `id`, `nombre`, `precio`, `categoria` y `stock`.
